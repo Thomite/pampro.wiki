@@ -1,1 +1,3 @@
-Welcome to the pampro wiki!
+pampro is a library that provides a set of generic objects to represent physical activity signals, and a set of functions that act upon those objects to derive summary measures relevant to researchers. It is designed this way to facilitate many different types of analyses, using data collected from virtually any device, under one framework.
+
+To analyse your dataset with pampro, you will first need to follow the [installation instructions](https://github.com/Thomite/pampro/wiki/Installation). To get an idea of what pampro can do with your data, you can tour the [examples section](https://github.com/Thomite/pampro/tree/master/examples). To apply an analysis to your dataset, you will need to [build a job file](https://github.com/Thomite/pampro/wiki/Building-a-job-file-for-batch-processing) and become familiar with the [batch processing](https://github.com/Thomite/pampro/wiki/Batch-processing) functions of pampro.
