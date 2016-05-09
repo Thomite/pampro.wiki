@@ -1,3 +1,8 @@
+# "Job files"
+In pampro, a job file is a file that contains a list of all the physical activity files in a dataset, and all the additional information to be supplied to an analysis function at run time. A simple analysis does not require any external information, so it only requires a job file that contains a column of IDs and filenames. However, more sophisticated analyses can be designed to make use of that extra information. For example, if a study asked participants to complete a sleep diary, those times could be added to the job file, and the analysis could have a few additional lines of code to ignore activity during those times.
+
+-----
+
 What follows is a verbosely commented Python code snippet to create a basic job file. The objective is to create a plaintext Comma Separated Values (CSV) file with 2 columns, containing an ID and respective filename, like this:
 
     id,filename
