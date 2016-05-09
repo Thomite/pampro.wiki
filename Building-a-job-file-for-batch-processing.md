@@ -1,0 +1,45 @@
+What follows is a verbosely commented Python code snippet to create a basic job file. The objective is to create a plaintext Comma Separated Values (CSV) file with 2 columns, containing an ID and respective filename, like this:
+
+    id,filename
+    person_A,C:/path/to/files/person_A.bin
+    person_B,C:/path/to/files/person_B.bin
+    ...
+    person_Z,C:/path/to/files/person_Z.bin
+
+
+This code will create a list of all the files in a given folder with a given suffix, create an output file called job_file.csv in that folder, and the ID for each file will simply be the filename without the filepath or file suffix.
+
+
+    import glob
+
+    # The folder containing your dataset - change this!
+    folder = "/path/to/your/data"
+
+    # Get a list of all files in the folder that end in .bin
+    # Change the .bin part if you have a different file format, such as .cwa
+    files = glob.glob(folder + "/*.bin")
+
+    # Create the actual output file in write mode
+    output = open(folder + "/job_file.csv", "w")
+
+    # Write the variable names as the first line
+    output.write("id,filename\n")
+
+    # For each filename in the folder
+    for f in files:
+
+        # Use the filename (not the full filepath) as the ID
+        # Trim the suffix off the filename
+        id = f.replace(folder + "/", "")
+        id = id.replace(".bin", "")
+
+        # Write the ID and filename as 1 line to the open file 
+        output.write(id + "," + f + "\n")
+
+    # Close the file
+    output.close()
+
+Copy this code into your favourite text editor, save it as build_job_file.py, and execute it at the command-line with:
+    ipython build_job_file.py
+
+If no errors appear at the terminal, there should be a file called job_file.csv in the nominated folder. If the file is empty except for the header information, the script did not find any relevant files in the folder - check that the folder path and suffix are correct.
