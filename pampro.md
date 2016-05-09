@@ -1,1 +1,0 @@
-pampro is a library that provides a set of generic objects to represent physical activity signals, and a set of functions that act upon those objects to derive summary measures relevant to researchers. It is designed this way to facilitate many different types of analyses, using data collected from virtually any device, under one framework.
