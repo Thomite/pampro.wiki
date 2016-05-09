@@ -1,1 +1,0 @@
-This page will contain instructions on how to use PAMPRO to analyse your own datasets.
