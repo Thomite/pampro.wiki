@@ -38,11 +38,11 @@ This code will create a list of all the files in a given folder with a given suf
 
         # Use the filename (not the full filepath) as the ID
         # Trim the suffix off the filename
-	id = f.replace(folder + "/", "")
-	id = id.replace(".bin", "")
+        id = f.replace(folder + "/", "")
+        id = id.replace(".bin", "")
 
         # Write the ID and filename as 1 line to the open file 
-	output.write(id + "," + f + "\n")
+        output.write(id + "," + f + "\n")
 
     # Close the file
     output.close()
